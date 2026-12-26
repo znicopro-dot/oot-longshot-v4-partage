@@ -1,0 +1,12 @@
+name: Verification du partage
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verifier les scripts et le contenu du depot
+        shell: powershell
+        run: ./tests/Test.ps1

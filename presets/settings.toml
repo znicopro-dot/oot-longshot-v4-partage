@@ -1,0 +1,150 @@
+# Longshot's settings for this profile: only what differs from the defaults, each under the mod whose setting it is.
+# The game writes this file; edit it while the game is closed. `longshot --list-settings` lists every setting and its values.
+
+["system/area-names"]
+area_name_banner = 0
+
+["system/audio"]
+mute_in_background = true
+
+["system/controller-speaker"]
+pad_speaker_enabled = 0
+
+["system/controls"]
+mouse_camera = "as-the-stick"
+layout_preset = "nintendo"
+toggle_a = false
+toggle_b = false
+toggle_x = false
+toggle_y = false
+toggle_ls = false
+toggle_rs = false
+toggle_l = false
+toggle_r = false
+toggle_zl = false
+toggle_zr = false
+toggle_plus = false
+toggle_minus = false
+toggle_left = false
+toggle_up = false
+toggle_right = false
+toggle_down = false
+
+["system/developer"]
+frame_pacing = true
+
+["system/fps-counter"]
+fps_counter = 1
+fps_counter_size = 1
+
+["system/gameplay"]
+pause_in_background = true
+fast_forward_trigger = "f2"
+fast_forward_speed = 300
+
+["system/graphics"]
+output_res = "1920x1080"
+dlss = "amd-fsr-3-1"
+resolution = 1
+sharpness = 50
+frame_rate_cap = 6
+fullscreen = true
+upscaling = "catmull-rom"
+anisotropic_filtering = "8x"
+memory_budget = "balanced"
+
+["system/interface"]
+compact_menu_key = 0
+game_language = "fr"
+
+["system/shadows"]
+shadow_resolution = "game-s"
+
+["system/text"]
+text_speed = 3
+
+[lines]
+crt_filter = 0
+crt_lines = 0
+texture_detail = 2
+foliage_distance = 75
+object_detail = 100
+grass_density = 75
+shadow_distance = 75
+contact_shadows = 0
+base_quality = 0
+field_of_view = 100
+skip_title_screen = 0
+skip_opening = 0
+item_wheel = 0
+cycle_items = 0
+text_size = 0
+fps_counter_position = 0
+version_and_hardware_at_every_level = 0
+vram_line = 1
+textures_line = 1
+draws_line = 1
+dispatches_line = 1
+render_passes_line = 1
+draws_skipped_line = 1
+texture_uploads_line = 1
+pipelines_built_line = 1
+gpu_slot_waits_line = 1
+queue_submits_line = 1
+write-backs_line = 1
+cpu_and_gpu_lines = 1
+auto_run = 0
+damage_taken = 1
+uncap_detail_sliders = 0
+discord_status = 1
+pad_a = 1
+key_a = "69,0"
+pad_b = 0
+key_b = "16,0"
+pad_x = 3
+key_x = "32,0"
+pad_y = 2
+key_y = "1,0"
+pad_ls = 7
+key_ls = "17,0"
+pad_rs = 8
+key_rs = "67,0"
+pad_l = 9
+key_l = "81,0"
+pad_r = 10
+key_r = "82,0"
+pad_zl = 15
+key_zl = "90,2"
+pad_zr = 16
+key_zr = "88,70"
+pad_plus = 6
+key_plus = "9,13"
+pad_minus = 4
+key_minus = "77,0"
+pad_left = 13
+key_left = "49,0"
+pad_up = 11
+key_up = "50,0"
+pad_right = 14
+key_right = "51,0"
+pad_down = 12
+key_down = "52,0"
+key_move_up = "87,0"
+key_move_down = "83,0"
+key_move_left = "65,0"
+key_move_right = "68,0"
+key_cam_up = "38,73"
+key_cam_down = "40,75"
+key_cam_left = "37,74"
+key_cam_right = "39,76"
+pad_note_l = -1
+key_note_l = "0,0"
+pad_note_r = -1
+key_note_r = "0,0"
+pad_note_a = -1
+key_note_a = "0,0"
+pad_note_y = -1
+key_note_y = "0,0"
+pad_note_x = -1
+key_note_x = "0,0"
+key_walk = "20,0"

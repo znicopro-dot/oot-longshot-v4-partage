@@ -1,0 +1,10 @@
+{
+  "name": "Ocarina — Longshot V4",
+  "version": "1.0.0",
+  "longshotVersion": "4.1.0",
+  "builderUrl": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/download/v4.1.0/longshot-builder-v4.1.0-windows-x64.exe",
+  "builderSha256": "f49aeff15e1ec2feb23d250b3c569fd6c87f2f1b522bdb8bb9b7320764c4cea1",
+  "releasePage": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.1.0",
+  "compatibleGameBuild": "e0f3ccfa",
+  "runtimeDirectory": "OotLongshot41"
+}
